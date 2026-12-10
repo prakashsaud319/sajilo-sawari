@@ -26,7 +26,7 @@ In Kanchanpur and Kailali there are no taxis — the auto rickshaw *is* the taxi
 
 Working in public, sprint by sprint. Each sprint ships to this repo.
 
-- [ ] **Sprint 1 — Product prototype**: interactive passenger + driver flows, live map of both cities, fare engine, booking lifecycle
+- [x] **Sprint 1 — Product prototype** ✅: interactive passenger + driver flows, live map of both cities, fare engine, booking lifecycle — shipped as `index.html` (open it in any browser)
 - [ ] **Sprint 2 — Real app core**: production web app (PWA), phone-OTP login design, backend API + database, driver onboarding & verification, admin panel
 - [ ] **Sprint 3 — Integrations**: eSewa/Khalti payments, SMS notifications, ratings & reviews, demand heatmap for drivers
 - [ ] **Sprint 4 — Launch prep**: Android packaging for Google Play (TWA), store listing, Mahendranagar pilot plan (first 20 drivers), pricing validation
@@ -44,4 +44,4 @@ Portfolio: https://prakash-saud-portfolio.vercel.app/
 
 ## Status
 
-🚧 In active development — Sprint 1 in progress (Dec 2026).
+🚧 In active development — Sprint 1 shipped (10 Dec 2026), Sprint 2 next: production app core.
