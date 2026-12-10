@@ -28,7 +28,7 @@ Working in public, sprint by sprint. Each sprint ships to this repo.
 
 - [x] **Sprint 1 — Product prototype** ✅: interactive passenger + driver flows, live map of both cities, fare engine, booking lifecycle — shipped as `index.html` (open it in any browser)
 - [x] **Sprint 2 — Real app core**: production web app (PWA), phone-OTP login design, backend API + database, driver onboarding & verification, admin panel
-- [ ] **Sprint 3 — Integrations**: eSewa/Khalti payments, SMS notifications, ratings & reviews, demand heatmap for drivers
+- [x] **Sprint 3 — Complete & harden**: eSewa/Khalti payments, SMS notifications, ratings & reviews, demand heatmap for drivers
 - [ ] **Sprint 4 — Launch prep**: Android packaging for Google Play (TWA), store listing, Mahendranagar pilot plan (first 20 drivers), pricing validation
 
 ## Tech direction
@@ -44,4 +44,4 @@ Portfolio: https://prakash-saud-portfolio.vercel.app/
 
 ## Status
 
-🚧 In active development — Sprint 2 production core shipped (10 Dec 2026) — real accounts, database, driver onboarding, admin. Sprint 1.3 shipped (10 Dec 2026): passenger and driver sides linked into one marketplace (shared trip, trip-code start, failure states, driver net earnings). Sprint 3 next: SMS OTP gateway, eSewa/Khalti payments, push notifications, Play Store closed test.
+🚧 In active development — Sprint 2 production core shipped (10 Dec 2026) — real accounts, database, driver onboarding, admin. Sprint 1.3 shipped (10 Dec 2026): passenger and driver sides linked into one marketplace (shared trip, trip-code start, failure states, driver net earnings). Sprint 3 shipped (10 Dec 2026): notification feed, reference-based eSewa/Khalti test checkout, security hardening, transparency section, offline handling. Launch (Play account + merchant accounts + SMS gateway) when ready.
