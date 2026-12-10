@@ -44,4 +44,4 @@ Portfolio: https://prakash-saud-portfolio.vercel.app/
 
 ## Status
 
-🚧 In active development — Sprint 1 shipped (10 Dec 2026), Sprint 2 next: production app core.
+🚧 In active development — Sprint 1.3 shipped (10 Dec 2026): passenger and driver sides linked into one marketplace (shared trip, trip-code start, failure states, driver net earnings). Sprint 2 next: production app core (accounts, backend, persistence).
