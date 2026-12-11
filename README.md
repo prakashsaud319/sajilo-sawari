@@ -1,5 +1,7 @@
 # Sajilo Sawari — सजिलो सवारी
 
+Built by **Prakash Saud** — B.Arch. student at Far-Western University, Mahendranagar, Nepal. Portfolio: https://www.saudprakash.com.np · LinkedIn: https://www.linkedin.com/in/prakashsaud
+
 **The auto rickshaw booking platform for Mahendranagar & Dhangadhi.**
 
 In Kanchanpur and Kailali there are no taxis — the auto rickshaw *is* the taxi. Thousands of autos run in Mahendranagar and Dhangadhi, yet there is no valid platform connecting them with passengers. People wait and walk; drivers circle empty. Sajilo Sawari fixes the matching: book an auto for a short city trip in a few taps, see a fixed fare before you ride, and watch your auto come to you on a live map.
