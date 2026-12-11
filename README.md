@@ -42,7 +42,7 @@ Working in public, sprint by sprint. Each sprint ships to this repo.
 ## Founder
 
 **Prakash Saud** — B.Arch. student, Far Western University, Mahendranagar, Nepal. Built for the cities he lives and studies in.
-Portfolio: https://prakash-saud-portfolio.vercel.app/
+Portfolio: https://www.saudprakash.com.np
 
 ## Status
 
